@@ -1,9 +1,1 @@
-{
-  "redirects": [
-    {
-      "source": "/:path*",
-      "destination": "https://confident-ai.com/:path*",
-      "permanent": false
-    }
-  ]
-}
+{"redirects":[{"source":"/(.*)","destination":"https://confident-ai.com/$1","permanent":false}]}
