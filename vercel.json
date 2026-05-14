@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://confident-ai.com/:path*",
+      "permanent": false
+    }
+  ]
+}
